@@ -58,3 +58,15 @@ Fire OS:
 - https://zenodo.org/records/23214102
 - https://zenodo.org/records/23826188
 
+SmartCast OS:
+- https://zenodo.org/records/24086754
+- https://zenodo.org/records/24089951
+- https://zenodo.org/records/24088813
+- https://zenodo.org/records/24091599
+- https://zenodo.org/records/23844551
+- https://zenodo.org/records/23841504
+- https://zenodo.org/records/23837602
+- https://zenodo.org/records/23834053
+- https://zenodo.org/records/23831219
+- https://zenodo.org/records/23830383
+- https://zenodo.org/records/23830042
